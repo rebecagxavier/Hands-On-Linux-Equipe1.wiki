@@ -14,5 +14,4 @@ sudo modprobe cp210x
 ### Comando para remover:
 sudo rmmod cp210x
 
-Paulo Vicor instalou ArduinoIDE, habilitou o driver e liderou o teste
-Rebeca Xavier auxiliou
+Paulo Vicor instalou ArduinoIDE, habilitou o driver e liderou o teste e Rebeca Xavier auxiliou

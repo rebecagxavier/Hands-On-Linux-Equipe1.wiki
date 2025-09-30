@@ -1,14 +1,14 @@
-# Validação do Ambiente e Conexão da PlacaValidação do Ambiente e Conexão da Placa
+### Validação do Ambiente e Conexão da PlacaValidação do Ambiente e Conexão da Placa
 
 Descrever as configurações realizadas na Arduino IDE (placa, porta, etc.).
 
 ### Comando para habilitar o driver:
 sudo modprobe cp210x
 
-### Comando para remover:
+# Comando para remover:
 sudo rmmod cp210x
 
-### Placa utilizada:
+# Placa utilizada:
 
 Node32s
 

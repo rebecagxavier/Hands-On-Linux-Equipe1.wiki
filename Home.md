@@ -1,19 +1,18 @@
 ## Validação do Ambiente e Conexão da PlacaValidação do Ambiente e Conexão da Placa
 
-Descrever as configurações realizadas na Arduino IDE (placa, porta, etc.).
+### Placa utilizada:
 
-### Comando para habilitar o driver:
+Node32s
+
+### Dificuldades encontradas 
+- Driver da placa não estava habilitado, foi necessário utilizar os comandos abaixo. Além disso, foi necessário instalar o Arduino IDE
+
+
+### Comando para habilitar o driver
 sudo modprobe cp210x
 
 ### Comando para remover:
 sudo rmmod cp210x
 
-### Placa utilizada:
-
-Node32s
-
-Incluir um print da tela do Monitor Serial mostrando a mensagem de sucesso.
-
-Listar as dificuldades encontradas (ex: driver da placa, permissões da porta serial) e as soluções aplicadas.
-
-Enumerar as contribuições de cada integrante.
+Paulo Vicor instalou ArduinoIDE, habilitou o driver e liderou o teste
+Rebeca Xavier auxiliou

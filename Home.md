@@ -1,4 +1,4 @@
- #Validação do Ambiente e Conexão da PlacaValidação do Ambiente e Conexão da PlacA
+# Validação do Ambiente e Conexão da PlacaValidação do Ambiente e Conexão da Placa
 
 Descrever as configurações realizadas na Arduino IDE (placa, porta, etc.).
 

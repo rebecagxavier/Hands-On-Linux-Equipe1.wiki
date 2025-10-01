@@ -1,4 +1,4 @@
-### foto nítida do circuito montado na protoboard.
+### Foto nítida do circuito montado na protoboard.
 
 ![-5109446954395044671_121](https://github.com/user-attachments/assets/74f1b656-5357-468b-8907-9f70cc2c8129)
 

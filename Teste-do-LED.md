@@ -69,4 +69,4 @@ https://www.espboards.dev/esp32/nodemcu-32s/#pinout
 - Rebeca Xavier
  Montou o circuito e escreu o código. 
 - Paulo Freitas
-Auxiliou em tudos
+Auxiliou em tudo

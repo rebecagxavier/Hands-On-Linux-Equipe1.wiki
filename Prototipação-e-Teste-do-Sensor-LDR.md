@@ -2,11 +2,11 @@
 * O LDR precisa de um resistor adicional em um circuito divisor de tensão porque o pino ADC de um microcontrolador (como o ESP32) lê tensões, não resistência. O LDR, por si só, varia sua resistência em resposta à luz, mas o ADC não pode medir essa variação de resistência diretamente.
 
 # Prints das telas de teste
-# Circuito Utilizado
+## Circuito Utilizado
 
-# Pouca Luz
+## Pouca Luz
 
-# Muita Luz
+## Muita Luz
 
 # Dificuldades encontradas
 * Encontrar o resistor com o valor correto.

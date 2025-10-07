@@ -1,4 +1,4 @@
-### Inclua o código-fonte completo do smartlamp.ino
+### Código-fonte completo do smartlamp.ino
 
 #define MODE_MANUAL 0
 #define MODE_AUTO   1
@@ -91,7 +91,6 @@ void processCommand(String command) {
     Serial.println("ERR Unknown command.");
 
 }
-
 
 void ledUpdate() {
   if (ledMode == MODE_MANUAL || (ledMode == MODE_AUTO && ldrGetValue() < thresholdValue)) {

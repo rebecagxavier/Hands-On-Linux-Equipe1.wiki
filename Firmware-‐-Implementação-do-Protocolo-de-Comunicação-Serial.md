@@ -66,6 +66,7 @@ void processCommand(String command) {
     }
   }
   else if (command.startsWith("SET_THRESHOLD ")) {
+    
     int thresholdTmp = command.substring(14).toInt();
     if (thresholdTmp >= 0 && thresholdTmp <= 100) {
       thresholdValue = thresholdTmp;
@@ -116,6 +117,7 @@ int ldrGetValue() {
 
 ### Prints do Monitor Serial mostrando exemplos de comandos enviados e respostas recebidas
 
+<img width="1920" height="1080" alt="Screenshot_20251007_171755" src="https://github.com/user-attachments/assets/572fa9ce-79b4-42f0-b205-a6ac6488a0d7" />
 
 
 ### Explique como você normalizou os valores do LDR (0-4095 para 0-100) e do LED (0-100 para 0-255)

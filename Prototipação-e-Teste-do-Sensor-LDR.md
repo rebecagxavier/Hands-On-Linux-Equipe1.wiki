@@ -8,6 +8,10 @@
 ## Muita Luz
 <img width="1024" height="768" alt="Screenshot_20250930_201013" src="https://github.com/user-attachments/assets/ab3404a7-ef6a-46b8-8add-816a2213462b" />
 
+## Foto do circuito:
+<img width="1231" height="721" alt="image" src="https://github.com/user-attachments/assets/bf9e0d24-aa33-4827-8b36-22c2eee7aca1" />
+
+
 # Dificuldades encontradas
 * Encontrar o resistor com o valor correto.
 * Configuração e habilitação da porta USB  do ESP32 no sistema Linux.

@@ -27,6 +27,21 @@ Print da entrada usb no dmesg
 Deu um erro de falha de serial
 <img width="1156" height="240" alt="image" src="https://github.com/user-attachments/assets/0351420f-673d-4a2a-929f-b6f81558fbb2" />
 
+Mas ajustamos e funcionou:
+<img width="1144" height="92" alt="image" src="https://github.com/user-attachments/assets/2599d841-264e-4110-8752-a930269c094f" />
+
+Local do driver:
+<img width="1498" height="79" alt="image" src="https://github.com/user-attachments/assets/02523137-c529-43cd-b9ec-887175fd5b58" />
+
+Funcionamento:
+Setando o led pra 1 (ativar)
+<img width="888" height="63" alt="image" src="https://github.com/user-attachments/assets/fb233931-f777-41a2-9ab1-aa762ade9492" />
+
+resposta no dmesg -w:
+<img width="784" height="145" alt="image" src="https://github.com/user-attachments/assets/03c48122-2e43-4537-98f8-d7a3e536f2c1" />
+
+
+
 
 
 ### 3. Contribuições de Cada Integrante
